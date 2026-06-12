@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Web Application Forms</title>
+    <link rel="stylesheet" type="text/css" href="home.css">
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+            margin:20px;
+        }
+        form{
+            background:white;
+            padding:20px;
+            margin-bottom:20px;
+            border-radius:8px;
+            box-shadow:0 0 5px gray;
+        }
+        h2{
+            color:darkblue;
+        }
+        input, select{
+            width:100%;
+            padding:8px;
+            margin:5px 0;
+        }
+        button{
+            background:darkblue;
+            color:white;
+            padding:10px;
+            border:none;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Login Form -->
+    <form>
+        <h2>Login Form</h2>
+        <label>Username:</label>
+        <input type="text" required>
+
+        <label>Password:</label>
+        <input type="password" required>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <!-- Student Registration Form -->
+    <form>
+        <h2>Student Registration Form</h2>
+
+        <label>Student Name:</label>
+        <input type="text" required>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <label>Gender:</label>
+        <select>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <label>Age:</label>
+        <input type="number">
+
+        <button type="submit">Register Student</button>
+    </form>
+
+    <!-- Entertainment Form -->
+    <form>
+        <h2>Entertainment Form</h2>
+
+        <label>Favorite Music:</label>
+        <input type="text">
+
+        <label>Favorite Movie:</label>
+        <input type="text">
+
+        <label>Favorite Sport:</label>
+        <input type="text">
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <!-- Course Registration Form -->
+    <form>
+        <h2>Course Registration Form</h2>
+
+        <label>Student Name:</label>
+        <input type="text">
+
+        <label>Course Name:</label>
+        <input type="text">
+
+        <label>Course Code:</label>
+        <input type="text">
+
+        <button type="submit">Register Course</button>
+    </form>
+
+    <!-- Book Registration Form -->
+    <form>
+        <h2>Book Registration Form</h2>
+
+        <label>Book Title:</label>
+        <input type="text">
+
+        <label>Author:</label>
+        <input type="text">
+
+        <label>ISBN:</label>
+        <input type="text">
+
+        <button type="submit">Register Book</button>
+    </form>
+
+</body>
+</html>
